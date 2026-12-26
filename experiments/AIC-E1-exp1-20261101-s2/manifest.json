@@ -1,0 +1,115 @@
+{
+  "run_id": "AIC-E1-exp1-20261101-s2",
+  "entry": "dynamics_l3_experiments",
+  "status": "completed",
+  "started_at": "2026-12-24T12:37:50.940845+00:00",
+  "finished_at": "2026-12-24T13:24:12.091375+00:00",
+  "command": [
+    "/home/sziit/.conda/envs/flybody312/bin/python",
+    "dynamics_l3_experiments.py",
+    "--input-root",
+    "/home/DATASET/FAFB-v783",
+    "--dataset",
+    "FAFB",
+    "--run-id",
+    "AIC-E1-exp1-20261101-s2",
+    "--output",
+    "/home/DATA/ConnetAnalys/AIC/experiments/AIC-E1-exp1-20261101-s2",
+    "--exp",
+    "1",
+    "--seeds",
+    "2"
+  ],
+  "cwd": "/home/DATA/ConnetAnalys/AIC/code",
+  "parameters": {
+    "input_root": "/home/DATASET/FAFB-v783",
+    "run_id": "AIC-E1-exp1-20261101-s2",
+    "output": "/home/DATA/ConnetAnalys/AIC/experiments/AIC-E1-exp1-20261101-s2",
+    "dataset": "FAFB",
+    "exp": 1,
+    "seeds": [
+      2
+    ]
+  },
+  "input_root": "/home/DATASET/FAFB-v783",
+  "output": "/home/DATA/ConnetAnalys/AIC/experiments/AIC-E1-exp1-20261101-s2",
+  "inputs": {
+    "analysis/pruned_t500/whole_brain_edges.csv": {
+      "sha256": "d58c51426fde3115eb6b6e6e5dcfdc0e97a0f6c02d75b3642bd477393996e6c3",
+      "bytes": 85439054
+    },
+    "analysis/pruned_t500/active_neurons.csv": {
+      "sha256": "913542c12026d6d5c3ce4adc986fd73464ae016002c796421c8a7ca025cb10ca",
+      "bytes": 1472246
+    },
+    "analysis/dale/neuron_ei.csv": {
+      "sha256": "286f3a4540789a0b3437cf5da49893aebda1340812055810c44ccbd5a623e0d2",
+      "bytes": 7112925
+    }
+  },
+  "code_sha256": {
+    "code/ai_baseline_cross_dataset.py": "705983deb37fb33fac30b26087376fe61ca7500d97c3018d3d42c8a49d1ca0eb",
+    "code/build_e3_inputs.py": "45586b4b9182cef4cc73a9ff93a652623555ae0f80437030fe2e9501e0943789",
+    "code/build_full_flywire_inputs.py": "8d2066edef381cf59f3f28b26d24d40fb50d014c85975466958f76d86fb9e720",
+    "code/criticality_positive_control.py": "ec42c2cd0a37498ccce9cf87a8a1263a886be7043f3125f4d7c1098dfb1d34a6",
+    "code/criticality_power_analysis.py": "58502f277b0e52a38b3670b646049b49ba847782cf785ced66e4da431ef516dc",
+    "code/criticality_threshold_positive_control.py": "222a2022e828b349ae6d07c5e193bb3eb6bda0a45c0c75fe4c5db1f00dc3c3ff",
+    "code/dataset_adapter.py": "2dfa8ab7ca2160dd8c30384fa7a09d0c30ba9a1db6a9c58b26c84d2e471b43ec",
+    "code/dynamics_criticality.py": "940f634b132a6d34f22997567c6c824c010e2b7a350c5f50e0475afd941661bd",
+    "code/dynamics_e3.py": "83f810ec64a84e38a8f27402bccec8f0208d12725c653856cbe3c37e89de010d",
+    "code/dynamics_e3b.py": "b12efd9260bf92ab21bc84656061c47045f3f4eee7326eaf458ae8e951006a73",
+    "code/dynamics_l3.py": "1e06ac52fb67ad70e1a627e8a0bf9ad8ea9a4d9357457ff9960e170222af24de",
+    "code/dynamics_l3_ablation.py": "c6d7fa6bcbe23c0f53b460841d52bc6773fc16ca4f11f5a79f9f61901524136f",
+    "code/dynamics_l3_experiments.py": "58eb5376f17eb6f42dd2e3666a1dc7e4e75315bd8ef180c2a6d757a042bf551c",
+    "code/dynamics_model.py": "452840337e77d4ba0b3b8c8d21ae8801ce7b40ab400175bf1e95a0f73c2c5db3",
+    "code/dynamics_stim_control.py": "9e9eeb26511e854ac02e3ecdc051b7a77cb031a2ae6a29108637c27d67977cf9",
+    "code/dynamics_stim_response.py": "0a7c9afccda4c1cf8a8a0fd1a8d9bbff60bedb163fca9184f70fa04e2d701c5d",
+    "code/dynamics_stim_response_e2b.py": "acc3b06842b50089597188256b38ab30f94027110be660c9c69609a2dd5242de",
+    "code/gate_sensitivity.py": "fa428b86d662fcb1149ee45eb7136482d87ac166209dca4bdffac3b59169dc06",
+    "code/ladder_balance_crossed.py": "95cd2bfff82d0dbf9a76675bc25bc69868140d8e02013ecf3134f1df7ec3a359",
+    "code/run_runtime.py": "7c52ccb200bc42d7212b5bf8a675ee510f621bff5b741bdf04ffc202d811e1c7"
+  },
+  "outputs": [
+    "l3_exp1_phase_diagram.csv",
+    "l3_exp1_point_s2_bal0.25_re2000.json",
+    "l3_exp1_point_s2_bal0.25_re4000.json",
+    "l3_exp1_point_s2_bal0.25_re6000.json",
+    "l3_exp1_point_s2_bal0.33_re2000.json",
+    "l3_exp1_point_s2_bal0.33_re4000.json",
+    "l3_exp1_point_s2_bal0.33_re6000.json",
+    "l3_exp1_point_s2_bal0.36_re2000.json",
+    "l3_exp1_point_s2_bal0.36_re4000.json",
+    "l3_exp1_point_s2_bal0.36_re6000.json",
+    "l3_exp1_point_s2_bal0.3_re2000.json",
+    "l3_exp1_point_s2_bal0.3_re4000.json",
+    "l3_exp1_point_s2_bal0.3_re6000.json",
+    "l3_exp1_point_s2_bal0.4_re2000.json",
+    "l3_exp1_point_s2_bal0.4_re4000.json",
+    "l3_exp1_point_s2_bal0.4_re6000.json"
+  ],
+  "output_sha256": {
+    "l3_exp1_phase_diagram.csv": "770c5059d0e381362cba395c6e5dc2c7582e081fb42d78504cdcb1a6a2af4149",
+    "l3_exp1_point_s2_bal0.25_re2000.json": "83ab0d56c7f869bcffbd8987eb12874c3971c004b1cd6d6c49450a874bb4a4a8",
+    "l3_exp1_point_s2_bal0.25_re4000.json": "3e2141effe29f0e15e29c7ea63962247a7e8c9891bb388b2eef7a8f820e2cd0e",
+    "l3_exp1_point_s2_bal0.25_re6000.json": "cf9f8f52bcc8c10eea07f6cb6a532ac7a54caf9e2689cb356a85206d00bcf695",
+    "l3_exp1_point_s2_bal0.33_re2000.json": "e862feb8b58c4e239ceac2f367052e30efb6732268dd497fedd629fd6816b68d",
+    "l3_exp1_point_s2_bal0.33_re4000.json": "0855a7b6b37a999c144eee70a3c700119ff3398c1fecbf8eedcf12de0408fd39",
+    "l3_exp1_point_s2_bal0.33_re6000.json": "87c252164bd7022186e026a9982242388397f05cd398ab7f6e767406a149dfb1",
+    "l3_exp1_point_s2_bal0.36_re2000.json": "c5c8debcb2ad1dd3a155dab3296cdf361caa180f221f597eb4ed4f75e5c27a45",
+    "l3_exp1_point_s2_bal0.36_re4000.json": "2a31b2035a2a85b3961aca7a101997b091b1d59b7fd3fb366563c511f26bc51e",
+    "l3_exp1_point_s2_bal0.36_re6000.json": "14d61b5b35bd4c8ec24ecc3a9903993eeda7f6db72efb9e91009932359a82f8e",
+    "l3_exp1_point_s2_bal0.3_re2000.json": "61333401e4d7f5eb9477288581010f1e4affeef0a327a341892a17fd96111663",
+    "l3_exp1_point_s2_bal0.3_re4000.json": "938116f2f522bd5f023b587ce36e448b91caf5708fe7e858d5ccae26345ce0f7",
+    "l3_exp1_point_s2_bal0.3_re6000.json": "19bade3bdfcc4821188d53ef8a80bc0348d7c804a5a02d600ac80ca5caf6bf96",
+    "l3_exp1_point_s2_bal0.4_re2000.json": "7120171fe4b6e91cc4bfc444136cf02c48859e351027180f20dc8ecf86b214f2",
+    "l3_exp1_point_s2_bal0.4_re4000.json": "fbfeb83565093fbff7d21e6f7b07fd54191dcedc62edc8506f2b8b1c6dbff023",
+    "l3_exp1_point_s2_bal0.4_re6000.json": "f032cc8e4e3fe239452f0d60f6bca506e7b0caee25a7d49468eeaac6f51984c6"
+  },
+  "environment": {
+    "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:38:16) [GCC 14.3.0]",
+    "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35",
+    "numpy": "2.4.6",
+    "polars": "1.41.2",
+    "scipy": "1.18.0"
+  }
+}

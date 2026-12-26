@@ -1,0 +1,122 @@
+{
+  "params": {
+    "tau_syn": {
+      "ACH": 2.0,
+      "GABA": 5.0,
+      "GLUT": 20.0
+    },
+    "tau_m_E": 20.0,
+    "tau_m_I": 10.0,
+    "sigma_ln_bg": 0.5,
+    "delay_bins_ms": [
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      3.5,
+      4.0
+    ],
+    "delay_homog_ms": 1.8,
+    "bg_inh_ratio": 1.0,
+    "probe_rates": [
+      500.0,
+      1000.0,
+      2000.0,
+      4000.0
+    ],
+    "probe_fmult": [
+      2.0,
+      4.0,
+      8.0
+    ],
+    "target_rate_lo": 1.0,
+    "target_rate_hi": 20.0,
+    "T_main": 1300.0,
+    "T_discard": 300.0,
+    "raster_sample_max_idx": 3000,
+    "ai_ff_max": 2.0,
+    "ai_cv_lo": 0.8,
+    "ai_cv_hi": 1.2,
+    "seed": 0
+  },
+  "seeds": [
+    4
+  ],
+  "configs": {
+    "Ca": {
+      "channels": true,
+      "ei_taum": true,
+      "hetero_bg": false,
+      "hetero_delay": false,
+      "bal_bg": false
+    },
+    "Cb": {
+      "channels": false,
+      "ei_taum": false,
+      "hetero_bg": true,
+      "hetero_delay": false,
+      "bal_bg": false
+    },
+    "Cc": {
+      "channels": false,
+      "ei_taum": false,
+      "hetero_bg": false,
+      "hetero_delay": true,
+      "bal_bg": false
+    },
+    "Cab": {
+      "channels": true,
+      "ei_taum": true,
+      "hetero_bg": true,
+      "hetero_delay": false,
+      "bal_bg": false
+    },
+    "Cac": {
+      "channels": true,
+      "ei_taum": true,
+      "hetero_bg": false,
+      "hetero_delay": true,
+      "bal_bg": false
+    },
+    "Cabc": {
+      "channels": true,
+      "ei_taum": true,
+      "hetero_bg": true,
+      "hetero_delay": true,
+      "bal_bg": false
+    },
+    "Cabc_bal": {
+      "channels": true,
+      "ei_taum": true,
+      "hetero_bg": true,
+      "hetero_delay": true,
+      "bal_bg": 1.0
+    },
+    "Cabc_bal05": {
+      "channels": true,
+      "ei_taum": true,
+      "hetero_bg": true,
+      "hetero_delay": true,
+      "bal_bg": 0.5
+    },
+    "Cabc_bal033": {
+      "channels": true,
+      "ei_taum": true,
+      "hetero_bg": true,
+      "hetero_delay": true,
+      "bal_bg": 0.33
+    }
+  },
+  "sources": {
+    "tau_syn_ACH": "Lee & O'Dowd 1999 J Neurosci (nAChR mEPSC decay ~2ms)",
+    "tau_syn_GABA": "Su & O'Dowd 2003 J Neurosci (Rdl fast IPSC)",
+    "tau_syn_GLUT": "Cully et al. 1996 (GluCl decay 17-40ms, 20ms)",
+    "tau_m_E": "Shiu 2024 / Kakaria & de Bivort 2017 (20ms)",
+    "tau_m_I": "Fast interneuron membrane time constant (10ms)",
+    "hetero_bg": "Mejias & Longtin 2014; Landau et al. 2016",
+    "delay_homog": "Paul et al. 2015 (1.8ms)",
+    "lif_base": "Shiu et al. 2024 Nature model.py"
+  }
+}

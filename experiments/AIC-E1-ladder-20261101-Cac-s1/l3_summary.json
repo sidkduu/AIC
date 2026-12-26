@@ -1,0 +1,14 @@
+[
+  {
+    "config": "Cac",
+    "seed": 1,
+    "mean_rate_hz": 10.801526466427608,
+    "rate_E_hz": 6.1572605162788125,
+    "rate_I_hz": 17.888785678094916,
+    "cv_isi_median": 0.41896532498665734,
+    "fano_factor_10ms": 1.88944318894784,
+    "welch_peak_hz": 31.73828125,
+    "welch_prom": 3.393346992074332,
+    "is_ai": false
+  }
+]

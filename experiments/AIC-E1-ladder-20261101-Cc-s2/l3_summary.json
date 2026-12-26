@@ -1,0 +1,14 @@
+[
+  {
+    "config": "Cc",
+    "seed": 2,
+    "mean_rate_hz": 4.484060927065171,
+    "rate_E_hz": 2.9204576861422806,
+    "rate_I_hz": 6.09398750211113,
+    "cv_isi_median": 0.4981777344099658,
+    "fano_factor_10ms": 16.941702689615703,
+    "welch_peak_hz": 26.85546875,
+    "welch_prom": 45.47463911568832,
+    "is_ai": false
+  }
+]

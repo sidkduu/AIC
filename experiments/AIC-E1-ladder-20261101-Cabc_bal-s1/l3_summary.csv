@@ -1,0 +1,2 @@
+config,seed,mean_rate_hz,rate_E_hz,rate_I_hz,cv_isi_median,fano_factor_10ms,welch_peak_hz,welch_prom,is_ai
+Cabc_bal,1,0.0,0.0,0.0,NaN,NaN,NaN,NaN,false

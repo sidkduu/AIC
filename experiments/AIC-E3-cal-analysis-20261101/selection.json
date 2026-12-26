@@ -1,0 +1,28 @@
+{
+  "preregistration_sha256": "5cbe372eeef0b552a9a5e211d287f72bdc572d9b73b9f09c0d95d10d694c4945",
+  "rule": ">=2/3 AI: pair selected by most seeds (ties lower r_med then lower f_mult); 1/3 AI: that pair + weak_calibration; 0/3: dataset not run",
+  "datasets": {
+    "BANC": {
+      "selected": {
+        "r_med": 4000.0,
+        "f_mult": 8.0
+      },
+      "run": true,
+      "weak_calibration": false,
+      "n_ai": 3,
+      "n_rows": 3
+    },
+    "MCNS": {
+      "selected": {
+        "r_med": 4000.0,
+        "f_mult": 8.0
+      },
+      "run": true,
+      "weak_calibration": false,
+      "n_ai": 2,
+      "n_rows": 3
+    }
+  },
+  "problems": [],
+  "derived_only": true
+}

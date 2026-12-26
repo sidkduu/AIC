@@ -1,0 +1,30 @@
+{
+  "started": 1798115880.6921957,
+  "elapsed_s": 9967.1,
+  "tasks": 72,
+  "completed": 72,
+  "failed": [],
+  "configs": [
+    "Ca",
+    "Ca_bal033",
+    "Cb",
+    "Cb_bal033",
+    "Cc",
+    "Cc_bal033",
+    "Cab",
+    "Cab_bal033",
+    "Cac",
+    "Cac_bal033",
+    "Cabc",
+    "Cabc_bal033"
+  ],
+  "datasets": [
+    "BANC",
+    "MCNS"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ]
+}

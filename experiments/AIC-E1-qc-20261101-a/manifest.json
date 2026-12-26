@@ -1,0 +1,80 @@
+{
+  "run_id": "AIC-E1-qc-20261101-a",
+  "entry": "dynamics_model",
+  "status": "completed",
+  "started_at": "2026-10-31T16:30:22.696710+00:00",
+  "finished_at": "2026-10-31T16:31:32.588825+00:00",
+  "command": [
+    "/home/sziit/.conda/envs/flybody/bin/python",
+    "dynamics_model.py",
+    "--input-root",
+    "/home/DATASET/FAFB-v783",
+    "--dataset",
+    "FAFB",
+    "--run-id",
+    "AIC-E1-qc-20261101-a",
+    "--output",
+    "/home/DATA/ConnetAnalys/AIC/experiments/AIC-E1-qc-20261101-a",
+    "--stages",
+    "L0"
+  ],
+  "cwd": "/home/DATA/ConnetAnalys/AIC/code/scripts",
+  "parameters": {
+    "input_root": "/home/DATASET/FAFB-v783",
+    "run_id": "AIC-E1-qc-20261101-a",
+    "output": "/home/DATA/ConnetAnalys/AIC/experiments/AIC-E1-qc-20261101-a",
+    "dataset": "FAFB",
+    "stages": [
+      "L0"
+    ]
+  },
+  "input_root": "/home/DATASET/FAFB-v783",
+  "output": "/home/DATA/ConnetAnalys/AIC/experiments/AIC-E1-qc-20261101-a",
+  "inputs": {
+    "analysis/pruned_t500/whole_brain_edges.csv": {
+      "sha256": "d58c51426fde3115eb6b6e6e5dcfdc0e97a0f6c02d75b3642bd477393996e6c3",
+      "bytes": 85439054
+    },
+    "analysis/pruned_t500/active_neurons.csv": {
+      "sha256": "913542c12026d6d5c3ce4adc986fd73464ae016002c796421c8a7ca025cb10ca",
+      "bytes": 1472246
+    },
+    "analysis/dale/neuron_ei.csv": {
+      "sha256": "286f3a4540789a0b3437cf5da49893aebda1340812055810c44ccbd5a623e0d2",
+      "bytes": 7112925
+    }
+  },
+  "code_sha256": {
+    "code/scripts/dataset_adapter.py": "2dfa8ab7ca2160dd8c30384fa7a09d0c30ba9a1db6a9c58b26c84d2e471b43ec",
+    "code/scripts/dynamics_criticality.py": "83be9980cfb422393264c1083575668c15e9b58afe5a36337280485c74750d5c",
+    "code/scripts/dynamics_e3.py": "83f810ec64a84e38a8f27402bccec8f0208d12725c653856cbe3c37e89de010d",
+    "code/scripts/dynamics_l3.py": "db13d7f1ff81a1073296f541ee8ce31cc05745c8c6989608b336a305d20e6609",
+    "code/scripts/dynamics_l3_ablation.py": "6162610599fa53eda8333cfc3fa24544a6be48fc6cc66ca77cb3f2a96efec74f",
+    "code/scripts/dynamics_l3_experiments.py": "58eb5376f17eb6f42dd2e3666a1dc7e4e75315bd8ef180c2a6d757a042bf551c",
+    "code/scripts/dynamics_model.py": "452840337e77d4ba0b3b8c8d21ae8801ce7b40ab400175bf1e95a0f73c2c5db3",
+    "code/scripts/dynamics_stim_control.py": "9e9eeb26511e854ac02e3ecdc051b7a77cb031a2ae6a29108637c27d67977cf9",
+    "code/scripts/dynamics_stim_response.py": "788c5b81a90b3bab6a85a00db102cdd4aa64d04c5a66f5eb0c97a17a36779cb1",
+    "code/scripts/run_runtime.py": "333cddec93200ca98e52b9a8acf79478ece03533db902522ce90442ba604b015"
+  },
+  "outputs": [
+    "eigen_spectrum.csv",
+    "input_qc.json",
+    "l0_stats.json",
+    "nodes.csv",
+    "row_sums.csv"
+  ],
+  "output_sha256": {
+    "eigen_spectrum.csv": "90db925d057dc9e0a395eba6a58157c10c119731d33c32154758d0c06a5f61a2",
+    "input_qc.json": "f76d1443673a45f72f5f264b5ff29fb0236dea25d56a2bafd39005737e0bcf2b",
+    "l0_stats.json": "b6425b699e38ae12af488608386339c87a6fb425bc7d50c60e508c179e5c49bc",
+    "nodes.csv": "60ac505eeacb9d9221ceb3b27c79f1f96e3deaa0698f093e9b888ea288b8e7fa",
+    "row_sums.csv": "b394e54181b40eacee3a6fc4f62b739293d1a041cf4fc2687f2c7006d42175fb"
+  },
+  "environment": {
+    "python": "3.10.20 (main, Mar 11 2026, 17:46:40) [GCC 14.3.0]",
+    "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35",
+    "numpy": "1.26.4",
+    "polars": "1.41.2",
+    "scipy": "1.15.3"
+  }
+}

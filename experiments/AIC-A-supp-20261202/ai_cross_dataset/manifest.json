@@ -1,0 +1,19 @@
+{
+  "run_id": "ai_cross_dataset",
+  "entry": "ai_baseline_cross_dataset",
+  "status": "completed",
+  "started_at": "2026-12-02T13:19:36",
+  "finished_at": "2026-12-02T13:19:36",
+  "command": [
+    "ai_baseline_cross_dataset.py",
+    "--out",
+    "/home/DATA/ConnetAnalys/AIC/experiments/AIC-A-supp-20261202/ai_cross_dataset"
+  ],
+  "parameters": {
+    "experiments": "/home/DATA/ConnetAnalys/AIC/experiments"
+  },
+  "outputs": [
+    "summary.csv",
+    "summary_by_group.csv"
+  ]
+}

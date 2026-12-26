@@ -1,0 +1,47 @@
+{
+  "configs": {
+    "Ca": {
+      "channels": true,
+      "ei_taum": true,
+      "hetero_bg": false,
+      "hetero_delay": false,
+      "bal_bg": 0.33
+    },
+    "Cb": {
+      "channels": false,
+      "ei_taum": false,
+      "hetero_bg": true,
+      "hetero_delay": false,
+      "bal_bg": 0.33
+    },
+    "Cc": {
+      "channels": false,
+      "ei_taum": false,
+      "hetero_bg": false,
+      "hetero_delay": true,
+      "bal_bg": 0.33
+    },
+    "Cab": {
+      "channels": true,
+      "ei_taum": true,
+      "hetero_bg": true,
+      "hetero_delay": false,
+      "bal_bg": 0.33
+    },
+    "Cac": {
+      "channels": true,
+      "ei_taum": true,
+      "hetero_bg": false,
+      "hetero_delay": true,
+      "bal_bg": 0.33
+    },
+    "Cabc": {
+      "channels": true,
+      "ei_taum": true,
+      "hetero_bg": true,
+      "hetero_delay": true,
+      "bal_bg": 0.33
+    }
+  },
+  "bal": 0.33
+}

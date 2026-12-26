@@ -1,0 +1,2 @@
+config,seed,mean_rate_hz,rate_E_hz,rate_I_hz,cv_isi_median,fano_factor_10ms,welch_peak_hz,welch_prom,is_ai
+Cabc_bal033,1,5.869706058788243,3.3640860007713074,10.864923789686788,0.9631447207401009,1.6284114136211265,2.44140625,13.14119236032408,true

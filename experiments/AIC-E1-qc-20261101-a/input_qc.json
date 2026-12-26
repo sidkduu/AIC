@@ -1,0 +1,33 @@
+{
+  "n_nodes": 30397,
+  "n_edges": 1374450,
+  "n_edges_zero_sign": 42675,
+  "node_sign_dist": [
+    {
+      "sign_physio": -1,
+      "len": 11842
+    },
+    {
+      "sign_physio": 0,
+      "len": 464
+    },
+    {
+      "sign_physio": 1,
+      "len": 18091
+    }
+  ],
+  "edge_sign_dist": [
+    {
+      "sign_physio": -1,
+      "len": 613160
+    },
+    {
+      "sign_physio": 0,
+      "len": 42675
+    },
+    {
+      "sign_physio": 1,
+      "len": 718615
+    }
+  ]
+}

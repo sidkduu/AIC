@@ -1,0 +1,14 @@
+[
+  {
+    "config": "Cabc_bal",
+    "seed": 2,
+    "mean_rate_hz": 0.0,
+    "rate_E_hz": 0.0,
+    "rate_I_hz": 0.0,
+    "cv_isi_median": NaN,
+    "fano_factor_10ms": NaN,
+    "welch_peak_hz": NaN,
+    "welch_prom": NaN,
+    "is_ai": false
+  }
+]

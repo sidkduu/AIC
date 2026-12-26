@@ -1,0 +1,34 @@
+{
+  "n_neurons": 102466,
+  "n_spikes": 695444,
+  "T_analyze_ms": 1000.0,
+  "mean_rate_hz": 6.787070833252005,
+  "median_rate_hz": 1.0,
+  "frac_active": 0.5070364803934964,
+  "rate_E_hz": 3.7627594432242955,
+  "rate_I_hz": 13.19674497159527,
+  "cv_isi_median": 0.9261221208847038,
+  "cv_isi_q05": 0.512047370529752,
+  "cv_isi_q95": 1.535088546911067,
+  "n_cv_neurons": 29153,
+  "fano_factor_10ms": 3.1066838451406587,
+  "welch_peak_hz": 2.44140625,
+  "welch_prom": 12.073688974440309,
+  "ai_state": {
+    "rate_in_physio": true,
+    "irregular": true,
+    "asynchronous": false,
+    "is_ai": false
+  },
+  "ai_exp": {
+    "is_ai": false,
+    "pathology": "synchronous(同步/节拍器)"
+  },
+  "wall_time_s": 554.8,
+  "config": "t100_s1_bal0.33",
+  "seed": 1,
+  "bal": 0.33,
+  "r_med": 4000.0,
+  "f_mult": 8.0,
+  "nnz": 3281372
+}

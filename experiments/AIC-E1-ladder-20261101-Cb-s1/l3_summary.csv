@@ -1,0 +1,2 @@
+config,seed,mean_rate_hz,rate_E_hz,rate_I_hz,cv_isi_median,fano_factor_10ms,welch_peak_hz,welch_prom,is_ai
+Cb,1,2.9971707734315887,2.199878392570892,3.669734842087485,0.4635549442396327,11.141723835135286,19.53125,21.82185805677027,false

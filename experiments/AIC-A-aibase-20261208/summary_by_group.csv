@@ -1,0 +1,11 @@
+stage,dataset,graph,n_attempted,n_ai,n_passed,n_match_failed,n_not_attempted
+E2b,Flywire,REAL,6,6,6,0,0
+E2b,Flywire,RG-deg,6,6,1,5,0
+E3,BANC,REAL,6,6,6,0,0
+E3,BANC,RG-deg,6,6,3,3,0
+E3,MCNS,REAL,6,6,6,0,0
+E3,MCNS,RG-deg,6,6,3,3,0
+E3b,BANC,REAL,6,6,6,0,0
+E3b,BANC,RG-deg,6,6,3,3,0
+E3b,MCNS,REAL,6,6,6,0,0
+E3b,MCNS,RG-deg,6,6,3,3,0

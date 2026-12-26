@@ -1,0 +1,128 @@
+{
+  "run_id": "AIC-E1-crit-20261101-s2",
+  "entry": "dynamics_criticality",
+  "status": "completed",
+  "started_at": "2026-12-24T12:37:50.791419+00:00",
+  "finished_at": "2026-12-24T15:38:15.969861+00:00",
+  "command": [
+    "/home/sziit/.conda/envs/flybody312/bin/python",
+    "dynamics_criticality.py",
+    "--input-root",
+    "/home/DATASET/FAFB-v783",
+    "--dataset",
+    "FAFB",
+    "--run-id",
+    "AIC-E1-crit-20261101-s2",
+    "--output",
+    "/home/DATA/ConnetAnalys/AIC/experiments/AIC-E1-crit-20261101-s2",
+    "--seeds",
+    "2"
+  ],
+  "cwd": "/home/DATA/ConnetAnalys/AIC/code",
+  "parameters": {
+    "input_root": "/home/DATASET/FAFB-v783",
+    "run_id": "AIC-E1-crit-20261101-s2",
+    "output": "/home/DATA/ConnetAnalys/AIC/experiments/AIC-E1-crit-20261101-s2",
+    "dataset": "FAFB",
+    "quick": false,
+    "seeds": [
+      2
+    ],
+    "null": null
+  },
+  "input_root": "/home/DATASET/FAFB-v783",
+  "output": "/home/DATA/ConnetAnalys/AIC/experiments/AIC-E1-crit-20261101-s2",
+  "inputs": {
+    "analysis/pruned_t500/whole_brain_edges.csv": {
+      "sha256": "d58c51426fde3115eb6b6e6e5dcfdc0e97a0f6c02d75b3642bd477393996e6c3",
+      "bytes": 85439054
+    },
+    "analysis/pruned_t500/active_neurons.csv": {
+      "sha256": "913542c12026d6d5c3ce4adc986fd73464ae016002c796421c8a7ca025cb10ca",
+      "bytes": 1472246
+    },
+    "analysis/dale/neuron_ei.csv": {
+      "sha256": "286f3a4540789a0b3437cf5da49893aebda1340812055810c44ccbd5a623e0d2",
+      "bytes": 7112925
+    }
+  },
+  "code_sha256": {
+    "code/ai_baseline_cross_dataset.py": "705983deb37fb33fac30b26087376fe61ca7500d97c3018d3d42c8a49d1ca0eb",
+    "code/build_e3_inputs.py": "45586b4b9182cef4cc73a9ff93a652623555ae0f80437030fe2e9501e0943789",
+    "code/build_full_flywire_inputs.py": "8d2066edef381cf59f3f28b26d24d40fb50d014c85975466958f76d86fb9e720",
+    "code/criticality_positive_control.py": "ec42c2cd0a37498ccce9cf87a8a1263a886be7043f3125f4d7c1098dfb1d34a6",
+    "code/criticality_power_analysis.py": "58502f277b0e52a38b3670b646049b49ba847782cf785ced66e4da431ef516dc",
+    "code/criticality_threshold_positive_control.py": "222a2022e828b349ae6d07c5e193bb3eb6bda0a45c0c75fe4c5db1f00dc3c3ff",
+    "code/dataset_adapter.py": "2dfa8ab7ca2160dd8c30384fa7a09d0c30ba9a1db6a9c58b26c84d2e471b43ec",
+    "code/dynamics_criticality.py": "940f634b132a6d34f22997567c6c824c010e2b7a350c5f50e0475afd941661bd",
+    "code/dynamics_e3.py": "83f810ec64a84e38a8f27402bccec8f0208d12725c653856cbe3c37e89de010d",
+    "code/dynamics_e3b.py": "b12efd9260bf92ab21bc84656061c47045f3f4eee7326eaf458ae8e951006a73",
+    "code/dynamics_l3.py": "1e06ac52fb67ad70e1a627e8a0bf9ad8ea9a4d9357457ff9960e170222af24de",
+    "code/dynamics_l3_ablation.py": "c6d7fa6bcbe23c0f53b460841d52bc6773fc16ca4f11f5a79f9f61901524136f",
+    "code/dynamics_l3_experiments.py": "58eb5376f17eb6f42dd2e3666a1dc7e4e75315bd8ef180c2a6d757a042bf551c",
+    "code/dynamics_model.py": "452840337e77d4ba0b3b8c8d21ae8801ce7b40ab400175bf1e95a0f73c2c5db3",
+    "code/dynamics_stim_control.py": "9e9eeb26511e854ac02e3ecdc051b7a77cb031a2ae6a29108637c27d67977cf9",
+    "code/dynamics_stim_response.py": "0a7c9afccda4c1cf8a8a0fd1a8d9bbff60bedb163fca9184f70fa04e2d701c5d",
+    "code/dynamics_stim_response_e2b.py": "acc3b06842b50089597188256b38ab30f94027110be660c9c69609a2dd5242de",
+    "code/gate_sensitivity.py": "fa428b86d662fcb1149ee45eb7136482d87ac166209dca4bdffac3b59169dc06",
+    "code/ladder_balance_crossed.py": "95cd2bfff82d0dbf9a76675bc25bc69868140d8e02013ecf3134f1df7ec3a359",
+    "code/run_runtime.py": "7c52ccb200bc42d7212b5bf8a675ee510f621bff5b741bdf04ffc202d811e1c7"
+  },
+  "outputs": [
+    "avalanches_s2_bal0.33_re4000.csv",
+    "avalanches_s2_bal0.33_re6000.csv",
+    "avalanches_s2_bal0.36_re4000.csv",
+    "avalanches_s2_bal0.36_re6000.csv",
+    "avalanches_s2_bal0.38_re4000.csv",
+    "avalanches_s2_bal0.38_re6000.csv",
+    "avalanches_s2_bal0.395_re4000.csv",
+    "avalanches_s2_bal0.395_re6000.csv",
+    "avalanches_s2_bal0.3_re4000.csv",
+    "avalanches_s2_bal0.3_re6000.csv",
+    "crit_point_s2_bal0.33_re4000.json",
+    "crit_point_s2_bal0.33_re6000.json",
+    "crit_point_s2_bal0.36_re4000.json",
+    "crit_point_s2_bal0.36_re6000.json",
+    "crit_point_s2_bal0.38_re4000.json",
+    "crit_point_s2_bal0.38_re6000.json",
+    "crit_point_s2_bal0.395_re4000.json",
+    "crit_point_s2_bal0.395_re6000.json",
+    "crit_point_s2_bal0.3_re4000.json",
+    "crit_point_s2_bal0.3_re6000.json",
+    "crit_seed_effects.csv",
+    "crit_summary.csv",
+    "crit_summary.json"
+  ],
+  "output_sha256": {
+    "avalanches_s2_bal0.33_re4000.csv": "173471512343a3daeea92c28988de93374b5776d6591702e5ea75c47c2bee9f8",
+    "avalanches_s2_bal0.33_re6000.csv": "22359b70e55d640bf48526a6d90a8cb86f8578a06c7e660765c4d8727d58c7cd",
+    "avalanches_s2_bal0.36_re4000.csv": "7e84369206761e7f74c0a62dc87c533efe12b16b5c414c156a2c652218b6ee9f",
+    "avalanches_s2_bal0.36_re6000.csv": "2e5ee6f5d85370f56674420e245d53e554fb44cbb79e0f298cab03a65092d4d3",
+    "avalanches_s2_bal0.38_re4000.csv": "dbf7cf4769d0bae12585378b1a53b47f38980b17cf4288eb5bc4093262daf580",
+    "avalanches_s2_bal0.38_re6000.csv": "5a6d7178c2819be383f889c3cb59849462d4eff1c0c0ad2c4953bf9769aa989a",
+    "avalanches_s2_bal0.395_re4000.csv": "bac0090f9e45615516576bcf636ef8cae36ba719b4300ad557e2cc2a07ba6b7a",
+    "avalanches_s2_bal0.395_re6000.csv": "85ab6119593648ecbbf3a2870a0f39f8f1fe635941c3df5eb3bb29c92e27ba44",
+    "avalanches_s2_bal0.3_re4000.csv": "25c8c04124f63ab7de08ceb20c718db0f8eb4d0c4e474ac1c3663aafd05db141",
+    "avalanches_s2_bal0.3_re6000.csv": "84af8c1e25b59087971a7c0022701b7dc075d4889fcc00a0ccca7897d2d6ff57",
+    "crit_point_s2_bal0.33_re4000.json": "d4aee8da6eab321cc8bdedbd30b551e7b9f2b5e985d9a74a2180bc509f282063",
+    "crit_point_s2_bal0.33_re6000.json": "f99a025296ae1f6abee5cb671a31c1e99d5d4d738a7c6d229b5ff61c270cd9bf",
+    "crit_point_s2_bal0.36_re4000.json": "5576d9005c6d810ab343ec35cfa8d9e6f08dd187247f3df1a19e1156e8504985",
+    "crit_point_s2_bal0.36_re6000.json": "39c5168a1c12533c94b6f322805abbae774b992081b5be4ba832079709a31257",
+    "crit_point_s2_bal0.38_re4000.json": "6c8f5c14c84606a04f39e7afe384cca35ebdc5e27571bedd90cee4e3d7f9e9f1",
+    "crit_point_s2_bal0.38_re6000.json": "bcfd656e0932610f31281ec9f3b484dbbd59b4d4da58dfce913fa74fca26b752",
+    "crit_point_s2_bal0.395_re4000.json": "a37114f218d097d513d225b0993f5055447c2acfb5750b7acf5ef8efb8c66885",
+    "crit_point_s2_bal0.395_re6000.json": "fb30a1bc367441831673fd4ceab414105e9b1e16d2112562b5b5b78e4eb142d2",
+    "crit_point_s2_bal0.3_re4000.json": "0ebe3f70daa4093e7aa58bbc4c9690110d2a39db89c85454074057317bfea5d2",
+    "crit_point_s2_bal0.3_re6000.json": "66a7acab398101e4a70cfd0c3373a676c32c1d93ec57e4b3f4321b64c070744d",
+    "crit_seed_effects.csv": "4f992f09ac32fce91f0de2dd75ed24cd49167d9d42dd0074716c760a1c1c9e55",
+    "crit_summary.csv": "c40c2fa8f89d0d34a89ecfdd703c71b343f90435c65dd035a7af173cb109dbb5",
+    "crit_summary.json": "3c1178a54fa9191dc4626944f73337205530763e3ab745a858861c30c58f098e"
+  },
+  "environment": {
+    "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:38:16) [GCC 14.3.0]",
+    "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35",
+    "numpy": "2.4.6",
+    "polars": "1.41.2",
+    "scipy": "1.18.0"
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "config": "Cabc_bal033",
+    "seed": 3,
+    "mean_rate_hz": 6.659769056156858,
+    "rate_E_hz": 3.7560665524293846,
+    "rate_I_hz": 11.083854078702922,
+    "cv_isi_median": 0.9493647257103857,
+    "fano_factor_10ms": 0.9795013263385646,
+    "welch_peak_hz": 156.25,
+    "welch_prom": 3.2102578883354336,
+    "is_ai": true
+  }
+]

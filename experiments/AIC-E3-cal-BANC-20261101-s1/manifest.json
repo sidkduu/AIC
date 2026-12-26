@@ -1,0 +1,92 @@
+{
+  "run_id": "AIC-E3-cal-BANC-20261101-s1",
+  "entry": "dynamics_l3",
+  "status": "completed",
+  "started_at": "2026-12-24T12:37:50.961945+00:00",
+  "finished_at": "2026-12-24T13:46:11.879269+00:00",
+  "command": [
+    "/home/sziit/.conda/envs/flybody312/bin/python",
+    "dynamics_l3.py",
+    "--input-root",
+    "/home/DATA/ConnetAnalys/AIC/inputs/BANC-v888",
+    "--dataset",
+    "BANC",
+    "--run-id",
+    "AIC-E3-cal-BANC-20261101-s1",
+    "--output",
+    "/home/DATA/ConnetAnalys/AIC/experiments/AIC-E3-cal-BANC-20261101-s1",
+    "--configs",
+    "Cabc_bal033",
+    "--seeds",
+    "1"
+  ],
+  "cwd": "/home/DATA/ConnetAnalys/AIC/code",
+  "parameters": {
+    "input_root": "/home/DATA/ConnetAnalys/AIC/inputs/BANC-v888",
+    "run_id": "AIC-E3-cal-BANC-20261101-s1",
+    "output": "/home/DATA/ConnetAnalys/AIC/experiments/AIC-E3-cal-BANC-20261101-s1",
+    "dataset": "BANC",
+    "configs": [
+      "Cabc_bal033"
+    ],
+    "seeds": [
+      1
+    ],
+    "probe_only": false
+  },
+  "input_root": "/home/DATA/ConnetAnalys/AIC/inputs/BANC-v888",
+  "output": "/home/DATA/ConnetAnalys/AIC/experiments/AIC-E3-cal-BANC-20261101-s1",
+  "inputs": {
+    "edges.csv": {
+      "sha256": "3b21210f2b2530e585127a437415c1521f22c161c1ea1378f2fe47b388baddc4",
+      "bytes": 522184209
+    },
+    "nodes.csv": {
+      "sha256": "0dd87bee8dc473d9a819c3246b0335df0657f546658c6f74a1603d8c6b483e89",
+      "bytes": 13093647
+    }
+  },
+  "code_sha256": {
+    "code/ai_baseline_cross_dataset.py": "705983deb37fb33fac30b26087376fe61ca7500d97c3018d3d42c8a49d1ca0eb",
+    "code/build_e3_inputs.py": "45586b4b9182cef4cc73a9ff93a652623555ae0f80437030fe2e9501e0943789",
+    "code/build_full_flywire_inputs.py": "8d2066edef381cf59f3f28b26d24d40fb50d014c85975466958f76d86fb9e720",
+    "code/criticality_positive_control.py": "ec42c2cd0a37498ccce9cf87a8a1263a886be7043f3125f4d7c1098dfb1d34a6",
+    "code/criticality_power_analysis.py": "58502f277b0e52a38b3670b646049b49ba847782cf785ced66e4da431ef516dc",
+    "code/criticality_threshold_positive_control.py": "222a2022e828b349ae6d07c5e193bb3eb6bda0a45c0c75fe4c5db1f00dc3c3ff",
+    "code/dataset_adapter.py": "2dfa8ab7ca2160dd8c30384fa7a09d0c30ba9a1db6a9c58b26c84d2e471b43ec",
+    "code/dynamics_criticality.py": "940f634b132a6d34f22997567c6c824c010e2b7a350c5f50e0475afd941661bd",
+    "code/dynamics_e3.py": "83f810ec64a84e38a8f27402bccec8f0208d12725c653856cbe3c37e89de010d",
+    "code/dynamics_e3b.py": "b12efd9260bf92ab21bc84656061c47045f3f4eee7326eaf458ae8e951006a73",
+    "code/dynamics_l3.py": "1e06ac52fb67ad70e1a627e8a0bf9ad8ea9a4d9357457ff9960e170222af24de",
+    "code/dynamics_l3_ablation.py": "c6d7fa6bcbe23c0f53b460841d52bc6773fc16ca4f11f5a79f9f61901524136f",
+    "code/dynamics_l3_experiments.py": "58eb5376f17eb6f42dd2e3666a1dc7e4e75315bd8ef180c2a6d757a042bf551c",
+    "code/dynamics_model.py": "452840337e77d4ba0b3b8c8d21ae8801ce7b40ab400175bf1e95a0f73c2c5db3",
+    "code/dynamics_stim_control.py": "9e9eeb26511e854ac02e3ecdc051b7a77cb031a2ae6a29108637c27d67977cf9",
+    "code/dynamics_stim_response.py": "0a7c9afccda4c1cf8a8a0fd1a8d9bbff60bedb163fca9184f70fa04e2d701c5d",
+    "code/dynamics_stim_response_e2b.py": "acc3b06842b50089597188256b38ab30f94027110be660c9c69609a2dd5242de",
+    "code/gate_sensitivity.py": "fa428b86d662fcb1149ee45eb7136482d87ac166209dca4bdffac3b59169dc06",
+    "code/ladder_balance_crossed.py": "95cd2bfff82d0dbf9a76675bc25bc69868140d8e02013ecf3134f1df7ec3a359",
+    "code/run_runtime.py": "7c52ccb200bc42d7212b5bf8a675ee510f621bff5b741bdf04ffc202d811e1c7"
+  },
+  "outputs": [
+    "l3_configs.json",
+    "l3_raster_sample_Cabc_bal033_s1.csv",
+    "l3_stats_Cabc_bal033_s1.json",
+    "l3_summary.csv",
+    "l3_summary.json"
+  ],
+  "output_sha256": {
+    "l3_configs.json": "a3e45be3679aac82f5871e4e24ca7e6b95dfed787489c0af29a5bc02fc7c79e2",
+    "l3_raster_sample_Cabc_bal033_s1.csv": "f72a6c7ff399d1f5e726a348987ce5b31d0e93bd5ede3216a848a315d46c3494",
+    "l3_stats_Cabc_bal033_s1.json": "1cbc4f1027574ee24d2df982556d0d8d5916a014584b195be21c3a8c11c9085f",
+    "l3_summary.csv": "a8e77081c6a59b56e008f566125cdcef582440f07431eed070b13caa228b6ada",
+    "l3_summary.json": "357fc9dec5781f414a8db3337760fa6328d2896319267e48dfe2f1c2b8b04e74"
+  },
+  "environment": {
+    "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:38:16) [GCC 14.3.0]",
+    "platform": "Linux-6.8.0-136-generic-x86_64-with-glibc2.35",
+    "numpy": "2.4.6",
+    "polars": "1.41.2",
+    "scipy": "1.18.0"
+  }
+}

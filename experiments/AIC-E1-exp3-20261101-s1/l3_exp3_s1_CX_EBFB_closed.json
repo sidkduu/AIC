@@ -1,0 +1,80 @@
+{
+  "n_neurons": 1784,
+  "n_spikes": 11754,
+  "T_analyze_ms": 1000.0,
+  "mean_rate_hz": 6.588565022421525,
+  "median_rate_hz": 0.0,
+  "frac_active": 0.34080717488789236,
+  "rate_E_hz": 5.513819095477387,
+  "rate_I_hz": 8.224852071005918,
+  "cv_isi_median": 0.8988081028699503,
+  "cv_isi_q05": 0.3142603597312139,
+  "cv_isi_q95": 1.7875235782328236,
+  "n_cv_neurons": 345,
+  "fano_factor_10ms": 0.87075378594521,
+  "welch_peak_hz": 4.8828125,
+  "welch_prom": 6.556644732251095,
+  "ai_state": {
+    "rate_in_physio": true,
+    "irregular": true,
+    "asynchronous": true,
+    "is_ai": true
+  },
+  "ai_exp": {
+    "is_ai": true,
+    "pathology": "AI"
+  },
+  "config": "s1_CX_EBFB_closed",
+  "seed": 1,
+  "region": "CX_EBFB",
+  "mode": "closed",
+  "n_edges": 62542,
+  "mean_frac_in_region": 0.5320142751644702,
+  "bg": {
+    "r_med": 8000.0,
+    "f_mult": 4.0
+  },
+  "probe_log": [
+    {
+      "r_med": 1000.0,
+      "f_mult": 4.0,
+      "mean_rate_hz": 0.0
+    },
+    {
+      "r_med": 2000.0,
+      "f_mult": 4.0,
+      "mean_rate_hz": 0.01868460388639761
+    },
+    {
+      "r_med": 4000.0,
+      "f_mult": 4.0,
+      "mean_rate_hz": 0.8781763826606878
+    },
+    {
+      "r_med": 8000.0,
+      "f_mult": 4.0,
+      "mean_rate_hz": 5.622197309417041
+    },
+    {
+      "r_med": 1000.0,
+      "f_mult": 8.0,
+      "mean_rate_hz": 0.12331838565022422
+    },
+    {
+      "r_med": 2000.0,
+      "f_mult": 8.0,
+      "mean_rate_hz": 1.4947683109118088
+    },
+    {
+      "r_med": 4000.0,
+      "f_mult": 8.0,
+      "mean_rate_hz": 5.70814648729447
+    },
+    {
+      "r_med": 8000.0,
+      "f_mult": 8.0,
+      "mean_rate_hz": 20.08594917787743
+    }
+  ],
+  "wall_time_s": 11.0
+}

@@ -1,0 +1,40 @@
+{
+  "raw": {
+    "variant": "raw",
+    "n": 30397,
+    "nnz": 1331775,
+    "w_min": -2633.0,
+    "w_max": 1482.0,
+    "row_sum_mean": 77.5734118498536,
+    "row_sum_std": 588.0222517478082,
+    "row_sum_q05": -428.0,
+    "row_sum_q50": 2.0,
+    "row_sum_q95": 798.1999999999971,
+    "row_sum_frac_neg": 0.4911668914695529,
+    "eigs_converged": true,
+    "k_used": 200,
+    "spectral_radius": 2492.229786040247,
+    "max_real": 1318.962100154035,
+    "n_real_part_gt1": 123,
+    "eig_wall_s": 32.2
+  },
+  "log": {
+    "variant": "log",
+    "n": 30397,
+    "nnz": 1331775,
+    "w_min": -7.876258882303226,
+    "w_max": 7.301822342137932,
+    "row_sum_mean": 10.186471654165093,
+    "row_sum_std": 76.43096831941315,
+    "row_sum_q05": -58.92465410156132,
+    "row_sum_q50": -1.9459101490553132,
+    "row_sum_q95": 118.66834679139563,
+    "row_sum_frac_neg": 0.5270585913083528,
+    "eigs_converged": true,
+    "k_used": 200,
+    "spectral_radius": 138.9051546179505,
+    "max_real": 69.20784908651898,
+    "n_real_part_gt1": 75,
+    "eig_wall_s": 36.7
+  }
+}

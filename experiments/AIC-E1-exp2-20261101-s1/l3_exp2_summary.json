@@ -1,0 +1,91 @@
+{
+  "runs": [
+    {
+      "seed": 1,
+      "quick_check": {
+        "T_ms": 500.0,
+        "mean_rate_hz": 6.6105342259871565
+      },
+      "probe_log": [
+        {
+          "r_med": 2000.0,
+          "f_mult": 4.0,
+          "mean_rate_hz": 0.025114021561623692
+        },
+        {
+          "r_med": 4000.0,
+          "f_mult": 4.0,
+          "mean_rate_hz": 0.7318850480484583
+        },
+        {
+          "r_med": 6000.0,
+          "f_mult": 4.0,
+          "mean_rate_hz": 2.69425955926844
+        },
+        {
+          "r_med": 2000.0,
+          "f_mult": 8.0,
+          "mean_rate_hz": 1.276813772373275
+        },
+        {
+          "r_med": 4000.0,
+          "f_mult": 8.0,
+          "mean_rate_hz": 6.8547290483347325
+        },
+        {
+          "r_med": 6000.0,
+          "f_mult": 8.0,
+          "mean_rate_hz": 14.396547797968758
+        }
+      ],
+      "selected": {
+        "r_med": 4000.0,
+        "f_mult": 8.0
+      },
+      "bal_finetune": [
+        {
+          "seed": 1,
+          "bal": 0.3,
+          "mean_rate_hz": 9.943717916186833,
+          "rate_E_hz": 5.9128619842043255,
+          "rate_I_hz": 18.49332105020728,
+          "cv_isi_median": 0.8402177726514422,
+          "fano_factor_10ms": 0.6145792639658925,
+          "welch_peak_hz": 102.5390625,
+          "welch_prom": 3.82628570532007,
+          "is_ai": true,
+          "pathology": "AI",
+          "wall_time_s": 556.3
+        },
+        {
+          "seed": 1,
+          "bal": 0.33,
+          "mean_rate_hz": 6.787070833252005,
+          "rate_E_hz": 3.7627594432242955,
+          "rate_I_hz": 13.19674497159527,
+          "cv_isi_median": 0.9261221208847038,
+          "fano_factor_10ms": 3.1066838451406587,
+          "welch_peak_hz": 2.44140625,
+          "welch_prom": 12.073688974440309,
+          "is_ai": false,
+          "pathology": "synchronous(同步/节拍器)",
+          "wall_time_s": 554.8
+        },
+        {
+          "seed": 1,
+          "bal": 0.36,
+          "mean_rate_hz": 3.936915659828626,
+          "rate_E_hz": 1.9949238578680204,
+          "rate_I_hz": 8.101274374328266,
+          "cv_isi_median": 1.030403291187225,
+          "fano_factor_10ms": 0.9662270699058008,
+          "welch_peak_hz": 126.953125,
+          "welch_prom": 2.2637087189045126,
+          "is_ai": true,
+          "pathology": "AI",
+          "wall_time_s": 552.5
+        }
+      ]
+    }
+  ]
+}

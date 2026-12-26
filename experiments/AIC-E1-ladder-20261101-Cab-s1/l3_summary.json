@@ -1,0 +1,14 @@
+[
+  {
+    "config": "Cab",
+    "seed": 1,
+    "mean_rate_hz": 4.885021548179097,
+    "rate_E_hz": 3.1538333978221216,
+    "rate_I_hz": 7.485813207228508,
+    "cv_isi_median": 0.3064453051731522,
+    "fano_factor_10ms": 1.2910835746514913,
+    "welch_peak_hz": 36.62109375,
+    "welch_prom": 3.967037426738021,
+    "is_ai": false
+  }
+]

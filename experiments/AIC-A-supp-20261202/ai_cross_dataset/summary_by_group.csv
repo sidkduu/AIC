@@ -1,0 +1,9 @@
+stage,dataset,graph,n_runs,n_ai,n_passed
+E3,BANC,REAL,6,6,6
+E3,BANC,RG-deg,5,5,5
+E3,MCNS,REAL,6,6,6
+E3,MCNS,RG-deg,3,3,3
+E3b,BANC,REAL,6,6,6
+E3b,BANC,RG-deg,5,5,5
+E3b,MCNS,REAL,6,6,6
+E3b,MCNS,RG-deg,3,3,3

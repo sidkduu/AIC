@@ -1,0 +1,4 @@
+bal,n,n_ai,frac_ai,pathologies,mean_rate_hz_mean,mean_rate_hz_sd,mean_rate_hz_n,rate_E_hz_mean,rate_E_hz_sd,rate_E_hz_n,rate_I_hz_mean,rate_I_hz_sd,rate_I_hz_n,cv_isi_median_mean,cv_isi_median_sd,cv_isi_median_n,fano_factor_10ms_mean,fano_factor_10ms_sd,fano_factor_10ms_n,welch_peak_hz_mean,welch_peak_hz_sd,welch_peak_hz_n,welch_prom_mean,welch_prom_sd,welch_prom_n
+0.3,3,3,1.0,AI,9.956083,0.048896,3,5.915354,0.037428,3,18.516782,0.210961,3,0.835578,0.004461,3,0.644397,0.091917,3,150.553385,42.027185,3,3.292326,0.48269,3
+0.33,3,2,0.6667,AI;synchronous(同步/节拍器),6.691143,0.086032,3,3.68031,0.07145,3,13.08244,0.111663,3,0.926633,0.000678,3,1.573867,1.329223,3,109.863281,98.29503,3,6.836163,4.548456,3
+0.36,3,3,1.0,AI,3.97121,0.092109,3,2.056027,0.081488,3,8.081826,0.144025,3,1.023818,0.006009,3,1.081314,0.121766,3,93.58724,77.601907,3,3.114022,0.790944,3

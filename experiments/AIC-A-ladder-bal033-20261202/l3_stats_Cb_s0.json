@@ -1,0 +1,108 @@
+{
+  "n_neurons": 30397,
+  "n_spikes": 153750,
+  "T_analyze_ms": 1000.0,
+  "mean_rate_hz": 5.05806494061914,
+  "median_rate_hz": 0.0,
+  "frac_active": 0.33592130802381814,
+  "rate_E_hz": 3.652700237687248,
+  "rate_I_hz": 6.549062658334741,
+  "cv_isi_median": 0.4012145126081769,
+  "cv_isi_q05": 0.18770262465081963,
+  "cv_isi_q95": 0.8205644594616305,
+  "n_cv_neurons": 6939,
+  "fano_factor_10ms": 9.601827642276422,
+  "welch_peak_hz": 21.97265625,
+  "welch_prom": 18.612359805785058,
+  "ai_state": {
+    "rate_in_physio": true,
+    "irregular": false,
+    "asynchronous": false,
+    "is_ai": false
+  },
+  "config": "Cb",
+  "seed": 0,
+  "channels": false,
+  "ei_taum": false,
+  "hetero_bg": true,
+  "hetero_delay": false,
+  "bal_bg": 0.33,
+  "bg_r_med_hz": 2000.0,
+  "bg_f_mult": 2.0,
+  "bg_w_mv": 0.55,
+  "wall_time_s": 74.1,
+  "tuning_log": [
+    {
+      "r_med": 500.0,
+      "f_mult": 2.0,
+      "mean_rate_hz": 0.001644899167681021,
+      "wall_s": 13.9
+    },
+    {
+      "r_med": 1000.0,
+      "f_mult": 2.0,
+      "mean_rate_hz": 0.7587371560789989,
+      "wall_s": 41.1
+    },
+    {
+      "r_med": 2000.0,
+      "f_mult": 2.0,
+      "mean_rate_hz": 4.90004496057725,
+      "wall_s": 50.8
+    },
+    {
+      "r_med": 4000.0,
+      "f_mult": 2.0,
+      "mean_rate_hz": 14.825585858253556,
+      "wall_s": 52.9
+    },
+    {
+      "r_med": 500.0,
+      "f_mult": 4.0,
+      "mean_rate_hz": 1.2253402199778487,
+      "wall_s": 34.8
+    },
+    {
+      "r_med": 1000.0,
+      "f_mult": 4.0,
+      "mean_rate_hz": 5.29986511826825,
+      "wall_s": 37.1
+    },
+    {
+      "r_med": 2000.0,
+      "f_mult": 4.0,
+      "mean_rate_hz": 14.908379116360166,
+      "wall_s": 34.7
+    },
+    {
+      "r_med": 4000.0,
+      "f_mult": 4.0,
+      "mean_rate_hz": 32.68107598337555,
+      "wall_s": 37.6
+    },
+    {
+      "r_med": 500.0,
+      "f_mult": 8.0,
+      "mean_rate_hz": 5.662291234880635,
+      "wall_s": 33.3
+    },
+    {
+      "r_med": 1000.0,
+      "f_mult": 8.0,
+      "mean_rate_hz": 15.925146121876061,
+      "wall_s": 33.3
+    },
+    {
+      "r_med": 2000.0,
+      "f_mult": 8.0,
+      "mean_rate_hz": 32.2780756872937,
+      "wall_s": 35.5
+    },
+    {
+      "r_med": 4000.0,
+      "f_mult": 8.0,
+      "mean_rate_hz": 60.406728734195255,
+      "wall_s": 39.0
+    }
+  ]
+}

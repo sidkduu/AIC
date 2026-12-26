@@ -1,0 +1,22 @@
+{
+  "run_id": "AIC-A-aibase-20261208",
+  "entry": "ai_baseline_cross_dataset",
+  "status": "completed",
+  "started_at": "2026-12-24T23:06:51",
+  "finished_at": "2026-12-24T23:06:51",
+  "command": [
+    "ai_baseline_cross_dataset.py",
+    "--out",
+    "/home/DATA/ConnetAnalys/AIC/experiments/AIC-A-aibase-20261208",
+    "--source-experiments",
+    "/home/DATA/ConnetAnalys/RAC/experiments"
+  ],
+  "parameters": {
+    "source_experiments": "/home/DATA/ConnetAnalys/RAC/experiments"
+  },
+  "outputs": [
+    "summary.csv",
+    "summary_by_group.csv"
+  ],
+  "note": "The AI denominator is the number of attempted runs. Runs that failed the baseline-match gate are parsed from incomparable.json and keep their recorded AI verdict."
+}

@@ -1,0 +1,61 @@
+{
+  "run_id": "gate_sensitivity",
+  "entry": "gate_sensitivity",
+  "status": "completed",
+  "started_at": "2026-12-25T00:16:53",
+  "finished_at": "2026-12-25T00:16:53",
+  "command": [
+    "gate_sensitivity.py",
+    "--out",
+    "/home/DATA/ConnetAnalys/AIC/experiments/AIC-A-supp-20261202/gate_sensitivity"
+  ],
+  "parameters": {
+    "scenarios": {
+      "base": {
+        "rate_lo": 1.0,
+        "rate_hi": 20.0,
+        "ff_hi": 2.0,
+        "cv_lo": 0.8,
+        "cv_hi": 1.2
+      },
+      "loose": {
+        "rate_lo": 1.0,
+        "rate_hi": 30.0,
+        "ff_hi": 3.0,
+        "cv_lo": 0.7,
+        "cv_hi": 1.3
+      },
+      "strict": {
+        "rate_lo": 2.0,
+        "rate_hi": 15.0,
+        "ff_hi": 1.5,
+        "cv_lo": 0.85,
+        "cv_hi": 1.15
+      },
+      "rate_only": {
+        "rate_lo": 1.0,
+        "rate_hi": 20.0,
+        "ff_hi": 1000000000.0,
+        "cv_lo": 0.0,
+        "cv_hi": 1000000000.0
+      },
+      "cv_only": {
+        "rate_lo": 0.0,
+        "rate_hi": 1000000000.0,
+        "ff_hi": 1000000000.0,
+        "cv_lo": 0.8,
+        "cv_hi": 1.2
+      },
+      "ff_only": {
+        "rate_lo": 0.0,
+        "rate_hi": 1000000000.0,
+        "ff_hi": 2.0,
+        "cv_lo": 0.0,
+        "cv_hi": 1000000000.0
+      }
+    }
+  },
+  "outputs": [
+    "summary.csv"
+  ]
+}
